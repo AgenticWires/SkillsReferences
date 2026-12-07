@@ -78,6 +78,7 @@ The description is the only text always in context, so it carries the entire tri
 
 - Build evaluations before writing extensive documentation: run the tasks without the skill, record the gaps, write the minimum that closes them, compare against the baseline (A4, A8, A14).
 - Run each case with the skill and without it (or with the previous version), and record time and tokens, so a skill that doubles tokens for no gain is visible (A4).
+- Do not hand-write the eval files: run `tools/skill-evals.sh` (see `tools/README.md`); it derives evals from the skill's examples and validates the set.
 - At least three evaluations; test with every model you plan to use, since Haiku needs more guidance and Opus tolerates less over-explanation (A8).
 - Read execution traces, not only outputs. Wasted steps point to vague instructions, inapplicable instructions or menus without a default (A2).
 - Fold every correction you had to make into the gotchas section (A2).

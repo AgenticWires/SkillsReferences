@@ -15,6 +15,7 @@ Maintainer notes on skill and subagent practice, gathered 2026-11-04 so nobody s
 | `writing-for-readers.md` | The plain-language, style-guide, cognitive-load and agent-briefing facts behind the plan schema, so they need no web search | A12, A13, A25-A28, B7, D3 |
 | `plan-format.md` | Why each field and writing rule of the implementation-plan schema exists, with its sources | A11-A13, A16, A25-A27, B1, B4, B5, B7, D3; facts in `writing-for-readers.md` |
 | `context-evidence.md` | The measured case for small prompts: papers, benchmarks, expert reports | B1-B6, C1, C2, C5 |
+| `tools/README.md` | The `tools/skill-evals.sh` script: scaffold, add and check a skill's `evals/` files from a few inputs | - |
 | `sources.md` | URL, tier and read depth for every ID | - |
 
 Tier order: A authority, B research, C experts, D community. Higher tier wins.
@@ -39,4 +40,5 @@ Tier order: A authority, B research, C experts, D community. Higher tier wins.
 | Should we keep a big AGENTS.md? | No. It raised cost 20%+ without a success gain; keep non-standard rules only. | subagents § Instruction files |
 | How is an implementation plan structured and worded? | Brief-field names in each phase, outcomes at the top, checks per phase, plain active sentences, one owner per fact. | plan-format |
 | What do the plain-language and style guides say? | Audience first, active voice, present tense, one idea per sentence, conditions before instructions, numbered steps. | writing-for-readers |
+| How do I create evals for a skill without writing the JSON? | `tools/skill-evals.sh scaffold SKILL_DIR`, then `add`, then `check`. | tools/README |
 | Should deploy-like skills be auto-invoked? | Not where the harness lets you block it (`disable-model-invocation` in Claude Code, `allow_implicit_invocation: false` in Codex). | skills-format § Per-harness |

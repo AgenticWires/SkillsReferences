@@ -2,7 +2,7 @@
 
 ## What this is
 
-A Markdown-only repository of best-practice notes on authoring skills and subagents. Every fact cites a source ID from `sources.md`. The notes interpret public sources in our own words; they never copy them.
+A Markdown repository (plus one helper script in `tools/`) of best-practice notes on authoring skills and subagents. Every fact cites a source ID from `sources.md`. The notes interpret public sources in our own words; they never copy them.
 
 ## Purpose
 
@@ -18,6 +18,8 @@ Let a maintainer or agent read the researched practice instead of searching the 
 - Name no model, provider-specific setting or harness unless the fact is about that harness and cites its source.
 - Before committing: every source ID cited exists in `sources.md`; every link and path resolves; `ACKNOWLEDGEMENTS.md` lists the terms of any new source group.
 - Consumers pin this repository as a submodule. Commit here first, then bump the pointer there.
+
+- To create or check a skill's evals, use `tools/skill-evals.sh` (usage in `tools/README.md`); do not write `evals.json` by hand.
 
 ## Do not
 
