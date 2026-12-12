@@ -24,5 +24,7 @@ Verify the current terms at each source before reusing anything beyond the facts
 | Agent Skills project (A1-A7) | Open-source project; terms are set in its repository. We reuse no text or code. |
 | Anthropic, OpenAI, Gemini CLI, Zed docs and posts (A8-A24) | Vendor terms apply. We only summarize facts and settings. |
 | arXiv papers and Chroma Research (B1-B6) | Rights belong to each author or publisher. We cite and summarize findings only. |
+| Cursor, Rust RFC, PEP, Spec Kit, OpenSpec and plan-mode docs (A29-A36) | Vendor or project terms apply. We only summarize facts and section names. |
+| arXiv, journal and Nielsen Norman Group research (B8-B24) | Rights belong to each author or publisher. We cite and summarize findings only. |
 | ISO 24495-1 (A27) | Copyrighted and paywalled. We did not read the standard; only public summaries are cited. |
-| Blogs, repositories and plugins (C1-C6, D1-D3) | Rights belong to each author. We summarize ideas only. |
+| Blogs, repositories and plugins (C1-C13, D1-D3) | Rights belong to each author. We summarize ideas only. |

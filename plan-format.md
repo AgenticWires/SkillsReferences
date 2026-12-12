@@ -65,5 +65,6 @@ Two requirements: (1) a subagent can execute the plan without drifting, (2) a pe
 - A27 (ISO 24495-1) was read through search-result summaries only; its four principles (relevant, findable, understandable, usable) agree with A25 but no rule here rests on its text alone.
 - B7 (cognitive load theory) was read through secondary teaching summaries; the primary papers were not retrieved. P6 and P9f name it as supporting only.
 - A25 `clear-short` and `style` pages were read for their first 2,600 characters.
+- The person's side was researched later: `plan-readability.md` holds the evidence on review effort and proposals Q1-Q13, which this schema has not adopted yet.
 - No source gives a numeric size limit for a plan. P13 is a rule of use, not a number.
 - Nothing here was tested against a no-skill baseline (R19). The next check is to run a planning task with the old and the new schema and compare executor reports for DEVIATIONS and BLOCKED counts.
