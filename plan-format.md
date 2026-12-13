@@ -55,7 +55,7 @@ Two requirements: (1) a subagent can execute the plan without drifting, (2) a pe
 ## Kept as is
 
 - Header fields `baseline`, `workspace`, `execution authorization`, `status`, `revision`: the orchestrator reads them at takeover.
-- `Evidence and assumptions` structure: A13 asks to investigate before claiming; the split verified, proposed, assumed, blocked makes that visible.
+- `Assumptions and evidence` structure: A13 asks to investigate before claiming; the split verified, proposed, assumed, blocked makes that visible.
 - `Integration and completion`, `Changes to the plan`: the orchestrator writes and reads them.
 - Markdown headings and labels rather than XML tags (A13): a person reads the plan, and labeled fields already separate the content types. No source measured XML against headings for this case.
 - Status vocabulary: owned by the orchestrator.
@@ -65,6 +65,6 @@ Two requirements: (1) a subagent can execute the plan without drifting, (2) a pe
 - A27 (ISO 24495-1) was read through search-result summaries only; its four principles (relevant, findable, understandable, usable) agree with A25 but no rule here rests on its text alone.
 - B7 (cognitive load theory) was read through secondary teaching summaries; the primary papers were not retrieved. P6 and P9f name it as supporting only.
 - A25 `clear-short` and `style` pages were read for their first 2,600 characters.
-- The person's side was researched later: `plan-readability.md` holds the evidence on review effort and proposals Q1-Q13, which this schema has not adopted yet.
+- The person's side was researched later: `plan-readability.md` holds the evidence on review effort and proposals Q1-Q13, and the trials behind the current section order, review block and size rules; its Q proposals beyond those are not adopted.
 - No source gives a numeric size limit for a plan. P13 is a rule of use, not a number.
 - Nothing here was tested against a no-skill baseline (R19). The next check is to run a planning task with the old and the new schema and compare executor reports for DEVIATIONS and BLOCKED counts.
