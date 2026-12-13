@@ -160,7 +160,18 @@ Plan sizes from the skill text: 2,790 to 3,040 words on task A against 4,050; 2,
 | E10 | Contract-driven phases held for edits to existing code when the instruction names the symbol and the change, and what must stay the same is a contract line or an acceptance check. | measured, two tasks |
 | E11 | The plan plus the phase manifests were enough to resume after an interruption and a conflicting commit, without verified-facts lists or recovery notes beyond those the size rules keep. | measured, two runs |
 
-Still open: a person as the reader. The omission fault (something the request asked for and the plan never mentions) was the only fault missed, three times in 32 whole-plan runs, twice by the small reader.
+The omission fault (something the request asked for and the plan never mentions) was the only fault missed. A follow-up of 124 more whole-plan reads, 156 in all, looked for the cause:
+
+| Reader | Previous template | New template |
+| --- | --- | --- |
+| Small model | 24/28 caught (86%) | 64/76 (84%) |
+| Mid-tier model | 15/16 (94%) | 34/36 (94%) |
+
+| ID | Finding | Basis |
+| --- | --- | --- |
+| E12 | Missing an omission is a property of the reader, not of the template. The rate was the same for both templates and depended on the reader model. Swapping a sentence-per-item review block for the four-bullet one changed nothing (18/22 against 24/28), and neither did a line mapping each request point to acceptance criteria (21/24). Every catch came from walking the request point by point against the plan; no plan text prompted it. This agrees with B20. | measured |
+
+Still open: a person as the reader, and whether anything on the planner's side (for example a forced request-to-criteria check while planning) stops the omission before the plan exists.
 
 ## Tensions
 
